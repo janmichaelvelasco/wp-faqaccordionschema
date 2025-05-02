@@ -1,0 +1,10 @@
+// index.scss
+$body-color: red;
+
+.wp-block-my-block {
+	color: $body-color;
+}
+/* style.css */
+.wp-block-my-block {
+	background-color: black;
+}

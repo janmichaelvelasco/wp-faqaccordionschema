@@ -1,0 +1,15 @@
+{
+  "name": "pfa-calc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "wp-scripts build --webpack-copy-php"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "mini-css-extract-plugin": "^2.9.2",
+    "webpack-fix-style-only-entries": "^0.6.1"
+  }
+}

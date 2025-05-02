@@ -1,0 +1,1 @@
+!function(){const e=document.querySelector(".menu");document.querySelector(".menu-toggle").addEventListener("click",(function(){e.classList.toggle("open")}))}();
