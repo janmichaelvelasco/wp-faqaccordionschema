@@ -1,14 +1,16 @@
 {
-  "name": "pfa-calc",
+  "name": "wp-boilerplate-mike",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build": "wp-scripts build --webpack-copy-php"
+    "build": "wp-scripts build --webpack-copy-php",
+    "watch": "wp-scripts build --watch"
   },
   "author": "",
   "license": "ISC",
   "description": "",
   "devDependencies": {
+    "@wordpress/scripts": "^30.20.0",
     "mini-css-extract-plugin": "^2.9.2",
     "webpack-fix-style-only-entries": "^0.6.1"
   }
