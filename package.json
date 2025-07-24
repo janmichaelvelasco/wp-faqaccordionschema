@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "build": "wp-scripts build --webpack-copy-php",
-    "watch": "wp-scripts build --watch"
+    "watch": "wp-scripts build --webpack-copy-php --watch"
   },
   "author": "",
   "license": "ISC",
