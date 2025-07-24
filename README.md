@@ -8,4 +8,4 @@ npm build
 
 enable the plugin on your wp dashboard. 
 
-tbc
+- npm run watch now working
