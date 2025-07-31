@@ -11,6 +11,7 @@
   "description": "",
   "devDependencies": {
     "@wordpress/scripts": "^30.20.0",
+    "glob": "^11.0.3",
     "mini-css-extract-plugin": "^2.9.2",
     "webpack-fix-style-only-entries": "^0.6.1"
   }
