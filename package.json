@@ -4,7 +4,9 @@
   "main": "index.js",
   "scripts": {
     "build": "wp-scripts build --webpack-copy-php",
-    "watch": "wp-scripts build --webpack-copy-php --watch"
+    "watch": "wp-scripts build --webpack-copy-php --watch",
+    "build:plugin": "rm -rf dist && mkdir dist && cp -r . dist/plugin && rm -rf dist/plugin/node_modules dist/plugin/src dist/plugin/.git dist/plugin/.gitignore dist/plugin/package*.json && cd dist && zip -r plugin.zip plugin && cd ..",
+    "release": "npm run build && npm run build:plugin"
   },
   "author": "",
   "license": "ISC",
@@ -14,5 +16,8 @@
     "glob": "^11.0.3",
     "mini-css-extract-plugin": "^2.9.2",
     "webpack-fix-style-only-entries": "^0.6.1"
+  },
+  "dependencies": {
+    "js-cookie": "^3.0.5"
   }
 }

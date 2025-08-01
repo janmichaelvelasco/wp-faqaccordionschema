@@ -8,4 +8,13 @@ npm build
 
 enable the plugin on your wp dashboard. 
 
-- npm run watch now working
+tbc
+
+| Script Name        | Description                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| **`build`**        | Compiles JS and CSS using `@wordpress/scripts` and copies PHP files using `--webpack-copy-php`.                           |
+| **`watch`**        | Same as `build` but runs in watch mode, automatically rebuilding on file changes.                                         |
+| **`build:plugin`** | Creates a clean `dist/plugin` directory excluding `node_modules`, `src`, and config files. Then zips it for distribution. |
+| **`release`**      | Runs `build` and then `build:plugin` to generate production-ready plugin files in one step.                               |
+
+
