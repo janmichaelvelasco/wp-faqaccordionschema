@@ -5,7 +5,7 @@
   "scripts": {
     "build": "wp-scripts build --webpack-copy-php",
     "watch": "wp-scripts build --webpack-copy-php --watch",
-    "build:plugin": "rm -rf dist && mkdir dist && cp -r . dist/plugin && rm -rf dist/plugin/node_modules dist/plugin/src dist/plugin/.git dist/plugin/.gitignore dist/plugin/package*.json && cd dist && zip -r plugin.zip plugin && cd ..",
+    "build:plugin": "rimraf dist && mkdir dist && xcopy /E /I . dist\\plugin && rimraf dist\\plugin\\node_modules dist\\plugin\\src dist\\plugin\\.git dist\\plugin\\.gitignore dist\\plugin\\package*.json && cd dist && powershell Compress-Archive -Path plugin -DestinationPath plugin.zip && cd ..",
     "release": "npm run build && npm run build:plugin"
   },
   "author": "",
@@ -13,8 +13,10 @@
   "description": "",
   "devDependencies": {
     "@wordpress/scripts": "^30.20.0",
+    "cross-env": "^10.0.0",
     "glob": "^11.0.3",
     "mini-css-extract-plugin": "^2.9.2",
+    "rimraf": "^6.0.1",
     "webpack-fix-style-only-entries": "^0.6.1"
   },
   "dependencies": {
