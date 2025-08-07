@@ -8,7 +8,15 @@ npm build
 
 enable the plugin on your wp dashboard. 
 
-tbc
+1️⃣ Create a Field Group attached to your block (FAQ Accordion):
+
+Repeater field: faq_items
+
+Text sub-field: question
+
+WYSIWYG or Textarea sub-field: answer
+
+2️⃣ Set the field group’s location rule to “Block is equal to FAQ Accordion”.
 
 | Script Name        | Description                                                                                                               |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
